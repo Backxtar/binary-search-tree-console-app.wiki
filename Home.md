@@ -1,7 +1,11 @@
+[![GitHub issues](https://img.shields.io/github/issues/Backxtar/Praktikum-5?color=%23fc4e03)](https://github.com/Backxtar/Praktikum-5/issues)
+![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/Backxtar/Praktikum-5)
+![GitHub all releases](https://img.shields.io/github/downloads/Backxtar/Praktikum-5/total?color=%2302b033)
+![GitHub repo size](https://img.shields.io/github/repo-size/Backxtar/Praktikum-5?color=%2302b033)
 # PAD Praktikum 5
 ## In diesem Praktikum geht es um Binärbäume.
 * [P5_Aufgabenstellung](https://www.dropbox.com/s/9hhfpnlrvqa92if/Aufgabe%205.pdf?dl=0)
-* [Programm als Stand-Alone.exe](https://www.dropbox.com/s/6ht5nqy81wb4jcg/P5_CLion.exe?dl=0)
+* [Programm als Stand-Alone.exe](https://www.dropbox.com/s/e44qwwsjwuubjuf/P5_CLion.exe?dl=0)
 
 ### Klassen die in dem Praktikum gefordert waren:
 
