@@ -5,7 +5,7 @@
 * [Source](https://github.com/Backxtar/Praktikum_5)
 ***
 
-### Funktionen aus dem Praktikum:
+### Funktionen die in dem Praktikum gefordert waren:
 * Insert
 * Delete
 * Clear
