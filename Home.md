@@ -1,4 +1,4 @@
-# PAD Praktikum 5.
+# PAD Praktikum 5
 
 ## In diesem Praktikum geht es um Binärbäume.
 * [P5_Aufgabenstellung](https://www.dropbox.com/s/9hhfpnlrvqa92if/Aufgabe%205.pdf?dl=0)
